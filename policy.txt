@@ -1,0 +1,20 @@
+SAMPLE CUSTOMER SUPPORT POLICY
+Fictional policy for demonstrating the claim checker. These rules do not describe a real company.
+
+RETURNS AND REFUNDS
+Customers may return unused items within 30 days of delivery.
+To request a return, customers must contact support and provide their order number.
+Return shipping is paid by the customer unless the item arrived damaged or incorrect.
+Refunds are issued to the original payment method after the returned item is received and inspected.
+Refunds usually appear within 5 to 10 business days after approval.
+Digital purchases are non-refundable once downloaded.
+
+SHIPPING
+Standard shipping usually takes 3 to 5 business days after an order is dispatched.
+Delivery times are estimates and may be longer during public holidays or severe weather.
+Customers receive a tracking link by email when their order is dispatched.
+
+ACCOUNT SUPPORT
+Customers can reset a password using the "Forgot password" link on the sign-in page.
+Support cannot change the email address on an account until the customer verifies account ownership.
+Support is available Monday through Friday, 9:00 a.m. to 5:00 p.m. local time, excluding public holidays.
